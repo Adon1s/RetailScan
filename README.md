@@ -6,9 +6,6 @@ RetailScan scrapes the same search term on **Temu** and **Amazon**, works out wh
 
 Matching uses three signals together (fuzzy title matching, sentence embeddings, and CLIP image embeddings). A **local vision-language model** then looks at both product photos and makes the final same-or-different call.
 
-<!-- TODO: add a screenshot or GIF here. This is the most important part of the README. -->
-<!-- ![Product matching dashboard](docs/screenshots/matching-dashboard.png) -->
-
 ---
 
 ## Features
@@ -94,7 +91,6 @@ The first time a scraper runs, it opens a visible browser window. You may have t
 
 ## What I learned
 
-<!-- Write this section in your own voice. Recruiters and other developers read it most closely. Some prompts: -->
 - Getting past bot detection on modern e-commerce sites (persistent profiles, human-like scrolling, rate limiting)
 - Combining cheap signals (fuzzy matching) with expensive ones (CLIP, a VLM) so the expensive ones only run on likely candidates
 - Caching embeddings and tracking comparison history so re-runs only cost as much as the new items
@@ -103,7 +99,6 @@ The first time a scraper runs, it opens a visible browser window. You may have t
 
 ## Why I stopped / what I'd do next
 
-<!-- Be honest and brief. For example: "I got the pipeline working end to end and learned what I set out to learn." Then list what you'd change: -->
 - Replace the CSV/JSON files with a real database (SQLite/Postgres)
 - Package everything as one app instead of separate scripts linked by wrapper files
 - Add proper tests and a `requirements.txt` lockfile
